@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mag 7 Stock Analysis - June 10, 2026</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --text-color: #c9d1d9;
+            --accent-color: #58a6ff;
+            --neon-green: #39ff14;
+            --neon-blue: #00f3ff;
+            --neon-purple: #bc13fe;
+            --danger: #ff4444;
+            --border-color: #30363d;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1, h2, h3 {
+            color: var(--accent-color);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        h1 {
+            text-align: center;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-bottom: 40px;
+            text-shadow: 0 0 10px var(--accent-color);
+        }
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+        .ticker-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px dashed var(--border-color);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .ticker-name {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: var(--neon-blue);
+        }
+        .price-info {
+            text-align: right;
+        }
+        .current-price {
+            font-size: 1.2em;
+            color: var(--neon-green);
+        }
+        .target-price {
+            font-size: 0.9em;
+            color: var(--text-color);
+            opacity: 0.8;
+        }
+        .section-title {
+            font-weight: bold;
+            margin-top: 15px;
+            display: flex;
+            align-items: center;
+            color: var(--accent-color);
+        }
+        .section-title span {
+            margin-right: 10px;
+        }
+        .separator {
+            margin: 15px 0;
+            color: var(--border-color);
+            letter-spacing: 5px;
+        }
+        .grade-box {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+        .grade-a { background: rgba(57, 255, 20, 0.2); color: var(--neon-green); border: 1px solid var(--neon-green); }
+        .grade-b { background: rgba(88, 166, 255, 0.2); color: var(--accent-color); border: 1px solid var(--accent-color); }
+        .grade-c { background: rgba(255, 68, 68, 0.2); color: var(--danger); border: 1px solid var(--danger); }
+        
+        .capex-tag {
+            background: #238636;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            margin-left: 10px;
+        }
+        
+        .mag7-summary {
+            background: linear-gradient(145deg, #161b22, #0d1117);
+            border: 2px solid var(--neon-purple);
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 MAGNIFICENT 7 ANALYSIS DASHBOARD 🚀</h1>
+        <p style="text-align: center; opacity: 0.7;">Data Snapshot: Wednesday, June 10, 2026</p>
+
+        <div class="dashboard-grid">
+            <!-- GOOGL -->
+            <div class="card">
+                <div class="ticker-header">
+                    <div class="ticker-name">GOOGLE (GOOGL) 🔍</div>
+                    <div class="price-info">
+                        <div class="current-price">63.55</div>
+                        <div class="target-price">Target: 15.00</div>
+                    </div>
+                </div>
+                
+                <div class="section-title"><span>✅</span> 1. ข้อดี (Pros)</div>
+                <p>📊 <b>Gemini 3.5 Momentum:</b> การเปิดตัว Gemini 3.5 Live Translate แสดงถึงความก้าวหน้าในเชิง AI Multimodal ที่ใช้งานได้จริง นอกจากนี้จำนวนผู้ใช้ Gemini App พุ่งแตะ 900 ล้านคนต่อเดือน (Doubling) เป็นสัญญาณบวกมากต่อการครองตลาด Consumer AI.</p>
+                <p>💰 <b>Financial Strength:</b> รายได้ไตรมาสล่าสุดโต 21.8% YoY แแตะ $109.9B พร้อม Net Margin ที่ขยายตัวแรงถึง 56.9% จากประสิทธิภาพการบริหารจัดการต้นทุนที่ดีเยี่ยม.</p>
+                
+                <div class="separator">--------------------</div>
+                
+                <div class="section-title"><span>⚠️</span> 2. จุดเสี่ยง (Risks)</div>
+                <p>🏗️ <b>Massive CapEx:</b> มีการใช้จ่าย CapEx สูงถึง $35.7B (โต 107% YoY) เพื่อสร้าง Infrastructure รองรับ AI ซึ่งอาจกดดัน Free Cash Flow ในระยะสั้นหากการสร้างรายได้จาก AI ไม่โตตามคาด.</p>
+                <p>⚖️ <b>Regulatory Pressure:</b> ยังคงเผชิญกับการตรวจสอบจากหน่วยงานกำกับดูแลทั้งใน US และ EU เกี่ยวกับการผูกขาดตลาด Search และโฆษณา.</p>
+                
+                <div class="separator">--------------------</div>
+                
+                <div class="section-title"><span>🏆</span> 3. สรุปเกรด (Grade)</div>
+                <div class="grade-box grade-a">GRADE: A</div>
+                <p><b>Justification:</b> Alphabet พิสูจน์แล้วว่าไม่ใช่แค่ตามหลังในสงคราม AI แต่กำลังขึ้นมาเป็นผู้นำด้วยฐานผู้ใช้มหาศาลและการเติบโตของรายได้ที่แข็งแกร่งกว่าที่ตลาดคาด (EPS Surprise 94.3%) การประกาศจ่ายเงินปันผลเพิ่มยังสะท้อนความเชื่อมั่นของบอร์ดบริหาร.</p>
+            </div>
+
+            <!-- MSFT -->
+            <div class="card">
+                <div class="ticker-header">
+                    <div class="ticker-name">MICROSOFT (MSFT) 💻</div>
+                    <div class="price-info">
+                        <div class="current-price">35.00</div>
+                        <div class="target-price">Target: 10.00</div>
+                    </div>
+                </div>
+                
+                <div class="section-title"><span>✅</span> 1. ข้อดี (Pros)</div>
+                <p>☁️ <b>Cloud & AI Dominance:</b> Azure ยังคงเติบโตอย่างแข็งแกร่งจากการเป็นโครงสร้างหลักของ Enterprise AI การผสมผสาน Copilot เข้ากับ Microsoft 365 สร้าง Upsell Opportunity ที่ชัดเจนมาก.</p>
+                <p>📉 <b>GARP Opportunity:</b> นักวิเคราะห์มองว่าเป็นหุ้น Growth At a Reasonable Price (GARP) ที่มีความเสี่ยงต่ำแต่กำไรสม่ำเสมอ EPS ล่าสุดโต 23.4% YoY.</p>
+                
+                <div class="separator">--------------------</div>
+                
+                <div class="section-title"><span>⚠️</span> 2. จุดเสี่ยง (Risks)</div>
+                <p>🧱 <b>Margin Contraction:</b> เริ่มเห็น Gross Margin ลดลงประมาณ 108bps YoY เนื่องจากต้นทุนในการรันโมเดล AI และค่าเสื่อมราคาจาก CapEx ที่เพิ่มขึ้น ($30.9B).</p>
+                <p>👤 <b>Board Changes:</b> การก้าวลงจากบอร์ดของ Reid Hoffman อาจส่งผลต่อมุมมองเชิงกลยุทธ์ในด้าน Networking และ AI Ecosystem ในระยะยาว.</p>
+                
+                <div class="separator">--------------------</div>
+                
+                <div class="section-title"><span>🏆</span> 3. สรุปเกรด (Grade)</div>
+                <div class="grade-box grade-a">GRADE: A</div>
+                <p><b>Justification:</b> ถึงแม้ Margin จะโดนกดดันบ้างจากการลงทุนหนัก แต่ Microsoft ยังเป็นบริษัทที่มี Ecosystem แข็งแกร่งที่สุดในกลุ่มบริษัท Tech ทั่วโลก ความสามารถในการสร้างกำไร (Net Margin 38.3%) ยังอยู่ในระดับท็อปของอุตสาหกรรม.</p>
+            </div>
+
+            <!-- META -->
+            <div class="card">
+                <div class="ticker-header">
+                    <div class="ticker-name">META (META) 📱</div>
+                    <div class="price-info">
+                        <div class="current-price">10.00</div>
+                        <div class="target-price">Target: 80 - 28</div>
+                    </div>
+                </div>
+                
+                <div class="section-title"><span>✅</span> 1. ข้อดี (Pros)</div>
+                <p>📈 <b>Explosive Growth:</b> รายได้เติบโต 33.1% YoY และ Net Income พุ่งแรง 60.9% การใช้ AI ปรับปรุง Ad Targeting และ Feed Recommender ทำงานได้ดีเกินคาด.</p>
+                <p>💸 <b>New Business Verticals:</b> Truist คาดการณ์โมเดลธุรกิจใหม่ (B2B Messaging/AI Services) อาจสร้างมูลค่าถึง $20B ในอนาคตอันใกล้.</p>
+                
+                <div class="separator">--------------------</div>
+                
+                <div class="section-title"><span>⚠️</span> 2. จุดเสี่ยง (Risks)</div>
+                <p>🇪🇺 <b>EU Antitrust:</b> ล่าสุดถูก EU สั่งให้เปิดทางให้คู่แข่งเข้าถึง AI Chatbot บน WhatsApp ได้ฟรี ซึ่งอาจกระทบความสามารถในการแข่งขันของ Meta AI ในยุโรป.</p>
+                <p>🏗️ <b>Infrastructure Bet:</b> ปรับเพิ่มเป้าหมาย CapEx ปี 2026 เป็น $125B - $145B ซึ่งเป็นตัวเลขที่สูงมากจนน่าตกใจ (Aggressive AI Infrastructure Spend).</p>
+                
+                <div class="separator">--------------------</div>
+                
+                <div class="section-title"><span>🏆</span> 3. สรุปเกรด (Grade)</div>
+                <div class="grade-box grade-b">GRADE: B+</div>
+                <p><b>Justification:</b> แม้ตัวเลขการเติบโตจะสวยหรูที่สุดในกลุ่ม แต่ความเสี่ยงด้านกฎเกณฑ์ใน EU และ "The Big AI Bet" ด้วย CapEx มหาศาลทำให้ต้องระมัดระวัง หากผลตอบแทนจากการลงทุนโครงสร้างพื้นฐานไม่เป็นไปตามเป้า อาจเกิดฟองสบู่ในหุ้นได้.</p>
+            </div>
+        </div>
+
+        <div class="mag7-summary">
+            <h2>🌍 OVERARCHING MAG 7 COMPARISON 🌍</h2>
+            <div class="separator">--------------------</div>
+            <p>📌 <b>AI Arms Race:</b> ในปี 2026 นี้ เราเห็นภาพชัดเจนว่าทั้ง 3 ยักษ์ใหญ่กำลังเข้าสู่สมรภูมิ "Infrastructure War" อย่างเต็มตัว โดยมีการอัดฉีดงบ <b>CapEx</b> รวมกันนับแสนล้านดอลลาร์ (META นำโด่งที่ $125B-$145B).</p>
+            <p>📌 <b>Valuation vs Growth:</b> GOOGL ดูจะมีความคุ้มค่าสูงสุดในเชิงพื้นฐาน (EPS Surprise สูงสุด), MSFT คือหุ้นพิมพ์เงินที่มั่นคงที่สุด, ส่วน META คือหุ้นสาย Growth ที่ดุดันที่สุดแต่แลกมาด้วยความเสี่ยงด้านกฎหมายและต้นทุนที่สูงลิ่ว.</p>
+            <p>📌 <b>Strategy Focus:</b> Google เน้น Multimodal Consumer AI, Microsoft เน้น Enterprise Copilot, และ Meta เน้น AI-Powered Ads & Messaging Ecosystem.</p>
+        </div>
+    </div>
+</body>
+</html>
